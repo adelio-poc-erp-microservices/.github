@@ -22,4 +22,5 @@ Documentation: https://github.com/<ORG>/poc-platform/tree/main/docs
 
 ## Topics
 All repositories are tagged with:
-`poc-erp`, `microservices`, `event-driven`, `hexagonal-architecture`
+`poc-erp`, `microservices`, `event-driven`, `hexagonal-architecture`, `kubernetes`, `aws-free-tier`, `rabbit-mq`, `grpc`
+
